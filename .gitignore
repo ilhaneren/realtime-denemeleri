@@ -1,0 +1,7 @@
+audiorecorderbackend/.gradle/
+audiorecorderbackend/build/
+audiorecorderbackend/.idea/
+__pycache__/
+*.pyc
+.venv/
+*.class
